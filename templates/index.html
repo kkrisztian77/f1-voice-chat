@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>F1 Voice Chat</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>F1 Chatbot (magyar) + böngészős hang</h1>
+      <p>Írj Forma–1 témában, a válaszokat a böngésző fel tudja olvasni.</p>
+    </header>
+
+    <main id="chat" class="chat"></main>
+
+    <div class="composer">
+      <input id="msg" placeholder="Pl.: Mi az a DRS? / Ki az a Lando Norris?" />
+      <button id="send" type="button">Küldés</button>
+    </div>
+
+    <div class="tts-controls">
+      <button id="play" type="button">🔊 Lejátszás</button>
+      <button id="stop" type="button">⏹ Stop</button>
+    </div>
+
+    <div id="status" class="status"></div>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
+
