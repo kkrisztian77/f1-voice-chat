@@ -18,8 +18,5 @@ pip install -r requirements.txt
 uvicorn app:app --reload
 ```
 
-## Böngésző
-http://127.0.0.1:8000
-
 ## .env
 OPENAI_API_KEY=SAJAT_API_KULCS
